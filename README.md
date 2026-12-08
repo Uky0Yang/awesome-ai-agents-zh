@@ -85,6 +85,7 @@ AI agents、MCP、AI coding、TypeScript 和开发者工具正在成为开源增
 | [LogNorm](https://lognorm.com) | 托管式 MCP 服务，把网站 SEO/GEO 增长待办（审计、修复、内容、AI 可见度）交给 Claude Code 等。 | N/A | 否 | 入门 |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | 把 agent 与模型之间的真实流量录成本地 trace，可离线重放和换模型对比，并提供读取 trace 的 MCP server。 | TypeScript | 是 | 进阶 |
 | [Doc2X MCP](https://github.com/NoEdgeAI/doc2x-mcp) | MIT 开源的 stdio MCP server，把 Doc2X 的 PDF/图片解析、公式表格识别和文档导出接入 agent；需自备按量计费的 API key。 | TypeScript | 是 | 进阶 |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | MIT 开源的 Streamable HTTP MCP 服务与 Agent Skill（免密文档 `https://imbawallet.com/mcp/docs` + Ed25519 预付费消费 `/mcp/spend`），支持虚拟 Visa/Mastercard 卡、150+ 国旅行 eSIM、20,000+ 礼品卡及 TRON/ETH/BTC KYT 风险筛查，无加密货币提现接口。 | TypeScript | 是 | 进阶 |
 
 ### RAG 与知识库
 
