@@ -198,6 +198,15 @@
     "stage": "进阶"
   },
   {
+    "category": "MCP 生态",
+    "name": "Health Vietnam",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "summary_zh": "循证医学与营养健康指南，开源 5 个 SKILL.md 与 15 语种目录，附免鉴权托管 Remote MCP 及 16 项临床计算工具。",
+    "language": "Markdown / JSON",
+    "open_source": true,
+    "stage": "入门"
+  },
+  {
     "category": "RAG 与知识库",
     "name": "LlamaIndex",
     "url": "https://github.com/run-llama/llama_index",
