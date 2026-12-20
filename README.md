@@ -60,6 +60,7 @@ AI agents、MCP、AI coding、TypeScript 和开发者工具正在成为开源增
 | [Aider](https://github.com/Aider-AI/aider) | 命令行 AI pair programming 工具，适合在 Git 仓库内进行可审查的代码修改。 | Python | 是 | 入门 |
 | [Orbi](https://github.com/orbi-build/orbi) | 基于 Pi 的自托管开源 coding agent：给 GitHub Issue 打 ai-ready 标签，它写代码、开 PR、另起会话按验收项评审，审过才合并并发版。 | Python | 是 | 进阶 |
 | [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | Hermes Agent 的工作流插件与技能集，提供调研、规划、代码审查和调试流程，可按任务类别配置模型；需先装好 Hermes。 | Python | 是 | 进阶 |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - | - | - |
 
 ### Agent 框架
 
